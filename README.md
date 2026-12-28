@@ -8,7 +8,7 @@
 
 I’m Ricardo, an automation developer from Brazil. I like starting with a question → **Which part of this do you keep doing by hand?**
 
-I’m exploring how to connect apps with **n8n** and automate the clicks in between with **Python** and **BotCity**.
+I build **automations** and **AI agents**, run **A/B tests**, and analyze the results to decide what to improve next.
 
 ## Toolbox
 
