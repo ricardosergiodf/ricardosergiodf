@@ -10,14 +10,6 @@ I’m Ricardo, an automation developer from Brazil. I like starting with a quest
 
 I’m exploring how to connect apps with **n8n** and automate the clicks in between with **Python** and **BotCity**.
 
-## Things I’ve built
-
-| Project | What it does |
-| :--- | :--- |
-| [**Multi-agent chat**](https://github.com/ricardosergiodf/chat-n8n-hyper) | Routes browser messages through a Netlify Function to an n8n webhook, keeping the shared secret on the server. |
-| [**FURIA Telegram bot**](https://github.com/ricardosergiodf/furia-telegram-bot) | Gives esports fans a menu to explore team rosters, tournament wins and FURIA’s history right in Telegram. |
-| [**Login automation**](https://github.com/ricardosergiodf/atividade-rpa-python) | Uses Python and BotCity to run a login sequence on a test website. |
-
 ## Toolbox
 
 **Automation & APIs** &nbsp; Python · n8n · BotCity · Postman<br>
